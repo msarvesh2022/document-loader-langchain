@@ -1,1 +1,1 @@
-## This repo is based on building a RAG based applocation, ispired by Langchain, Campusx, Gemini
+## This repo is based on building a RAG based application, inspired by Langchain, Campusx, Gemini.
