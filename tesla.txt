@@ -1,0 +1,13 @@
+"Tesla, Inc. is an American electric vehicle and 
+clean energy company founded by Elon Musk and others in 2003. 
+It is known for revolutionizing the auto industry with high-performance electric 
+cars like the Model S, Model 3, Model X, and Model Y. 
+Tesla also manufactures energy storage solutions such as the Powerwall
+ and solar products. The company leads in autonomous driving technology 
+ through its Full Self-Driving (FSD) system. Tesla’s mission is
+  to accelerate the world’s transition to sustainable energy.
+   With global Gigafactories and innovative R&D, Tesla continues to
+    shape the future of transportation and energy.
+
+
+"

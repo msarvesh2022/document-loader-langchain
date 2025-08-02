@@ -1,0 +1,1 @@
+## This repo is based on building a RAG based applocation, ispired by Langchain, Campusx, Gemini
